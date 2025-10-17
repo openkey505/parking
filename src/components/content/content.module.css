@@ -1,0 +1,161 @@
+.spaceContent {
+    margin-top: 100px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cards > div{
+    width: 22%;
+    height: 30vh;
+    background-color: white;
+    border-radius: 12px;
+    padding-top: 6vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14%;
+    
+    border: 1px solid rgb(216, 216, 216);
+    box-shadow: 2px 2px 4px rgba(11, 6, 53, 0.322), -1px -1px 4px rgba(11, 6, 53, 0.315);
+}
+
+.cards img{
+    width: 41%;
+    height: 41%;
+}
+
+.cards span{
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(70, 70, 70);
+}
+
+.card4 div {
+    display: flex;
+    gap: 6px;
+}
+
+
+/* sec id */
+.freeId {
+    width: 100%;
+    height: 20vh;
+    background-color: white;
+    border-radius: 12px;
+    margin-top: 64px;
+    text-align: center;
+    border: 1px solid rgb(206, 206, 206);
+    padding-top: 15px;
+}
+
+.mbh3 {
+    margin-bottom: 16px;
+}
+
+.freeId form{
+    display: flex;
+    justify-content: center;
+}
+
+.InputBox {
+    width: 40%;
+    height: 6vh;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+
+.InputBox input{
+    width: 75%;
+    height: 100%;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    padding-right: 5px;
+    transition: all 0.3s;
+}
+
+.InputBox input:focus{
+    outline: none;
+    background-color: rgb(245, 245, 245);
+}
+
+.InputBox button{
+    width: 25%;
+    height: 100%;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;;
+}
+
+/* table */
+.tableCar {
+    width: 100%;
+    height: 40vh;
+    background-color: white;
+    border-radius: 12px;
+    margin-top: 46px;
+    margin-bottom: 60px;
+}
+
+.tableCar table{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 12px;
+    border-collapse: separate;
+    border-spacing: 10px;
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.tableCar th{
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 12px;
+    background-color: rgb(204, 204, 204);
+    padding: 8px;
+}
+
+.tableCar td{
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 12px;
+    background-color: rgba(216, 216, 216, 0.555);
+}
+
+.tableCar td:hover{
+    background-color: rgba(216, 216, 216, 0.815);
+}
+
+.tableCar button{
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: rgb(123, 136, 255);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tableCar button:hover{
+    background-color: rgb(26, 49, 255);
+}
+
+.colorPoor {
+    color: rgb(255, 172, 47);
+}
+
+.colorUse {
+    color: rgb(142, 211, 38);
+}
